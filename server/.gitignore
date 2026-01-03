@@ -1,0 +1,16 @@
+# env
+.env
+.env.*
+server/.env
+client/.env
+
+# deps / build
+node_modules/
+dist/
+build/
+
+# logs
+*.log
+
+# OS
+.DS_Store

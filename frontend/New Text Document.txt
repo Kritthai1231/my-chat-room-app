@@ -1,0 +1,4 @@
+mongodb
+
+username :kritthai_db
+password: Q1T0m4gNRq2LG1ad
